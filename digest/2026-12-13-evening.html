@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-13 晚报</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC",sans-serif;background:#f4f5f7;margin:0;padding:14px 12px 40px;line-height:1.65;color:#1c1c1e}
+main{max-width:680px;margin:0 auto}
+.head{background:#fff;border-radius:16px;padding:18px 18px 14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.head h1{font-size:21px;margin:0 0 6px}
+.head .meta{color:#8e8e93;font-size:13px}
+section{background:#fff;border-radius:16px;padding:6px 16px 14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden}
+h3{font-size:15px;margin:14px 0 10px;padding:9px 12px;border-radius:10px;letter-spacing:.5px}
+h3.n1{background:#eef2ff;color:#2b3a8f;border-left:4px solid #4f6ef7}
+h3.n2{background:#e9f7ef;color:#155c36;border-left:4px solid #2f9e5f}
+h3.n3{background:#fff4e5;color:#8a4b00;border-left:4px solid #f0932b}
+h3.n4{background:#fdeaf1;color:#8e1f4d;border-left:4px solid #e0468a}
+h3.n5{background:#eef0f2;color:#3a3a3c;border-left:4px solid #8e8e93}
+h3.n6{background:#e6f6f8;color:#0d5c66;border-left:4px solid #1fa2b8}
+.item{padding:10px 2px 12px;border-bottom:1px solid #f0f0f2}
+.item:last-child{border-bottom:none}
+.item p{margin:6px 0 8px;font-size:15px}
+.item strong{font-size:16px;color:#111;display:block;margin-bottom:2px;line-height:1.45}
+img{width:100%;max-height:260px;object-fit:cover;border-radius:12px;margin:8px 0;display:block;background:#f0f0f2}
+a.src{display:inline-block;font-size:13px;color:#007aff;text-decoration:none;background:#f0f6ff;padding:3px 10px;border-radius:20px}
+footer{text-align:center;color:#a1a1a6;font-size:12px;margin:18px 0 0}
+</style></head><body><main>
+<div class="head"><h1>2026-12-13 晚报</h1><div class="meta">12 条 · 生成于 20:09 · 本地 qwen3:14b</div></div>
+<h3 class="n1">【AI 与大模型】</h3>
+<p><div class="item"><strong>GPT-6.3 Astra is a beast at video creation and 3D modeling</strong>
+OpenAI 的 GPT-6.3 Astra 在视频生成和 3D 建模方面表现出色，仅发布 48 小时就引起广泛关注，对 AI 视频工具领域有重要参考价值。
+<a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">原文</a>
+<img src="images/2026-12-13-evening/00.jpg" alt="配图" /></p>
+<p><details class="read"><summary>展开读正文（不用跳出 App）</summary><p>GPT-6.3 Astra is a beast at video creation and 3D modeling 13th December 2026 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I’ll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6, which was released on November 4th. Here’s one of those re</p></details><div class="acts" data-url="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" data-title="GPT-6.3 Astra is a beast at video creation and 3D modeling"><a class="act go primary" href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><div class="item"><strong>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</strong>
+Simon Willison 推出 shot-scraper 工具，帮助代理生成工作视频，对 AI 视频生成工具开发者具有启发意义。
+<a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">原文</a>
+<img src="images/2026-12-13-evening/01.jpg" alt="配图" /></p>
+<p><details class="read"><summary>展开读正文（不用跳出 App）</summary><p>13th December 2026 - Link Blog shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13). Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Recent articles - GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 - dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 - A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 - Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026</p></details><div class="acts" data-url="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" data-title="shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"><a class="act go primary" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://simonwillison.net/2026/Dec/13/shot-scraper-video/"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><div class="item"><strong>People worry they'll forget how to think for themselves, Anthropic survey finds</strong>
+Anthropic 调查显示，近 50 万用户中，超过 62% 的人担心对 AI 产生依赖，对 AI 伦理研究和用户行为分析有重要意义。
+<a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">原文</a>
+<img src="images/2026-12-13-evening/02.png" alt="配图" /></p>
+<p><details class="read"><summary>展开读正文（不用跳出 App）</summary><p>People worry they'll forget how to think for themselves, Anthropic survey finds Many AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen. According to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: "I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages. What makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey. THE DECODER+ AI News Without the Hype – Curated by Hum</p></details><div class="acts" data-url="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/" data-title="People worry they'll forget how to think for themselves, Anthropic survey finds"><a class="act go primary" href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><div class="item"><strong>Nvidia cuts Jensen Huang’s salary to $1 amid government investigations - The Rundown AI</strong>
+黄仁勋因政府调查被削减年薪至 1 美元，事件涉及 AI 硬件巨头与监管之间的关系，值得关注。
+<a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE02cm1UQzBwRGRXbVFrNjVkMDlvaDdxaXh2RlV4bDlGWlhXd0dncFZMcXpDLVo2dHRlaVktbEZVajVIdFViWTRRaWE5TVFCZEx6OHZDTVphRUJDMGlzZU1pQ1lteER4dXo2NTdTaWJ0cGQ1QkpRaGh4SUpzc1VsRlU?oc=5">原文</a>
+<img src="images/2026-12-13-evening/03.jpg" alt="配图" /></p>
+<div class="acts" data-url="https://news.google.com/rss/articles/CBMif0FVX3lxTE02cm1UQzBwRGRXbVFrNjVkMDlvaDdxaXh2RlV4bDlGWlhXd0dncFZMcXpDLVo2dHRlaVktbEZVajVIdFViWTRRaWE5TVFCZEx6OHZDTVphRUJDMGlzZU1pQ1lteER4dXo2NTdTaWJ0cGQ1QkpRaGh4SUpzc1VsRlU?oc=5" data-title="Nvidia cuts Jensen Huang’s salary to $1 amid government investigations - The Rundown AI"><a class="act go primary" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE02cm1UQzBwRGRXbVFrNjVkMDlvaDdxaXh2RlV4bDlGWlhXd0dncFZMcXpDLVo2dHRlaVktbEZVajVIdFViWTRRaWE5TVFCZEx6OHZDTVphRUJDMGlzZU1pQ1lteER4dXo2NTdTaWJ0cGQ1QkpRaGh4SUpzc1VsRlU?oc=5" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://news.google.com/rss/articles/CBMif0FVX3lxTE02cm1UQzBwRGRXbVFrNjVkMDlvaDdxaXh2RlV4bDlGWlhXd0dncFZMcXpDLVo2dHRlaVktbEZVajVIdFViWTRRaWE5TVFCZEx6OHZDTVphRUJDMGlzZU1pQ1lteER4dXo2NTdTaWJ0cGQ1QkpRaGh4SUpzc1VsRlU?oc=5"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n2">【市场行情】</h3>
+<p><div class="item"><strong>Fed's Warsh may not be able to avoid the Cook case much longer</strong>
+联邦储备委员会的 Kevin Warsh 面临 Lisa Cook 案的挑战，可能影响美联储政策走向，对宏观经济有潜在影响。
+<a href="https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html">原文</a>
+<img src="images/2026-12-13-evening/04.jpg" alt="配图" /></p>
+<p><details class="read"><summary>展开读正文（不用跳出 App）</summary><p>An unprecedented White House hearing scheduled for Monday to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook will put the spotlight on President Donald Trump's continued challenges to Fed independence. And it could quickly bring that challenge to the desk of Trump's own Fed Chairman, Kevin Warsh. Should Cook be fired again by the president, Warsh will be faced with a difficult choice: enforcing the president's decision, or following the precedent of former Fed Chair Jerome Powell, who allowed Cook to remain in office while she challenged her firing. A three-member panel is set to hear a presentation from the Justice Department on allegations that Cook fraudulently designated two homes as primary residences on mortgage applications. Cook has denied that her intent was to defraud lenders, who themselves have raised no objections. More than 15 months after the allegations surfaced, Cook has not been charged with any crime. It is unclear if Cook will even attend the hearing. Cook's lawyers objected to the decision to have the Justice Department make the presentation, arguing that it was uncalled for in a "personnel matter" and said in a letter to the White House that the hearing was shaping up to be an ambush to gather evidence for a potential criminal prosecution. If the panel recommends Cook's firing and the president follows through, the matter will a</p></details><div class="acts" data-url="https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html" data-title="Fed's Warsh may not be able to avoid the Cook case much longer"><a class="act go primary" href="https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><div class="item"><strong>What made the Fed change its tune on inflation — and start talking tough about raising rates</strong>
+美联储因通胀压力加大，开始讨论加息，对科技行业融资环境可能产生影响，需关注后续政策变化。
+<a href="https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories">原文</a>
+<img src="images/2026-12-13-evening/05.jpg" alt="配图" /></p>
+<div class="acts" data-url="https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories" data-title="What made the Fed change its tune on inflation — and start talking tough about raising rates"><a class="act go primary" href="https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n3">【学术与博士】</h3>
+<p><div class="item"><strong>PhD Studentship: The Physics of Learning in Robotic Metamaterials</strong>
+伯明翰大学提供博士生奖学金，研究机器人超材料中的学习物理机制，适合对 AI 与机器人交叉领域感兴趣的研究者。
+<a href="https://www.jobs.ac.uk/job/DTN744/phd-studentship-the-physics-of-learning-in-robotic-metamaterials">原文</a>
+<img src="images/2026-12-13-evening/06.png" alt="配图" /></p>
+<p><details class="read"><summary>展开读正文（不用跳出 App）</summary><p>Join us! Are you a curiosity-driven scientist with a background in physics, engineering, applied mathematics or a related discipline? Join us to lead work at intersection of metamaterials, soft matter physics, and robotics. Look at https://binyshlab.com for some of our work. This position revolves around the physics of active mechanical metamaterials and distributed robotic systems, combining table-top experiments with theoretical modelling. The project will focus on self-learning active mechanical networks but will be tailored to your interests and expertise. What will you do? Nature overflows with simple organisms–from starfish to bacteria–that function without a brain. In contrast to a conventional robot, which is centrally controlled and rigid, these living materials are mechanically soft, and spread actuation, feedback and computation right across their bodies, blurring the boundary between material and machine. Living systems are unconventional robots indeed. Our work hints that key platforms to capture such material intelligence are ‘robotic metamaterials’–mechanical networks built from many sensors and actuators that locally communicate with one another to achieve collective functionality. These active networks could enable next-generation bioinspired robots that operate without central control, withstand massive damage and adapt to ever-changing environments. In this P</p></details><div class="acts" data-url="https://www.jobs.ac.uk/job/DTN744/phd-studentship-the-physics-of-learning-in-robotic-metamaterials" data-title="PhD Studentship: The Physics of Learning in Robotic Metamaterials"><a class="act go primary" href="https://www.jobs.ac.uk/job/DTN744/phd-studentship-the-physics-of-learning-in-robotic-metamaterials" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.jobs.ac.uk/job/DTN744/phd-studentship-the-physics-of-learning-in-robotic-metamaterials"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><div class="item"><strong>PhD Studentship in Soft Robotics and Embodied Intelligence</strong>
+阅读大学提供软机器人与具身智能博士生奖学金，适合对 AI 与机器人交叉领域感兴趣的研究者，地点为英国雷丁。
+<a href="https://www.jobs.ac.uk/job/DTP262/phd-studentship-in-soft-robotics-and-embodied-intelligence">原文</a>
+<img src="images/2026-12-13-evening/07.png" alt="配图" /></p>
+<details class="read"><summary>展开读正文（不用跳出 App）</summary><p>Project title: Emergence of embodied intelligence through bioelectrical learning in soft brain-body Supervisors: Dr Yoshikatsu Hayashi (principal supervisor) Project Overview How can intelligence emerge when a brain and body interact, rather than being designed separately? A new Leverhulme Trust-funded project at the University of Reading, led by Dr Yoshikatsu Hayashi, will explore how intelligence could emerge from interactions between soft materials, a robotic body and its environment. In living organisms, the brain and body develop together through continuous sensory feedback, a principle known as embodiment. Neural communication fundamentally relies on the movement of charged particles called ions. Interestingly, ions also flow through water-rich hydrogels, where polymer networks can guide their movement. Could this provide a primitive form of electrical communication without neurons? Previous research demonstrated that electroactive gels could improve their performance in the computer game Pong through feedback, suggesting that materials can exhibit adaptive behaviour without living neurons (https://www.nature.com/articles/d41586-024-02704-y). Building on this discovery, the project will connect hydrogel networks to a soft robotic body, investigating whether ionic communication, rhythmic movement and sensory feedback can collectively generate adaptive behaviour. By explori</p></details><div class="acts" data-url="https://www.jobs.ac.uk/job/DTP262/phd-studentship-in-soft-robotics-and-embodied-intelligence" data-title="PhD Studentship in Soft Robotics and Embodied Intelligence"><a class="act go primary" href="https://www.jobs.ac.uk/job/DTP262/phd-studentship-in-soft-robotics-and-embodied-intelligence" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.jobs.ac.uk/job/DTP262/phd-studentship-in-soft-robotics-and-embodied-intelligence"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n4">【建筑与数字建造】</h3>
+<p><div class="item"><strong>Kronløb Island / Vilhelm Lauritzen Architects + Cobe</strong>
+哥本哈根新开发的 Kronløb 岛由 Vilhelm Lauritzen Architects 和 Cobe 设计，展示数字建造与城市规划的结合，对建筑与数字建造领域有参考价值。
+<a href="https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe">原文</a>
+<img src="images/2026-12-13-evening/08.jpg" alt="配图" /></p>
+<details class="read"><summary>展开读正文（不用跳出 App）</summary><p>- Architects: Cobe, Vilhelm Lauritzen Architects - Area: 32400 m² - Year: 2023 - Photographs:Sjavit Maestro, Astrid Maria Rasmussen Text description provided by the architects. Kronløb Island is a newly constructed island located in Copenhagen's recently developed district; Nordhavn. Danish firm Vilhelm Lauritzen Architects has led a team comprised of COBE, Sted, and Rambøll in the design of a brand-new island in Copenhagen's harbour. Making use of bridge connections to both Århusgadekvarteret and Sundmolen, Kronløb Island serves as an important stepping stone and gateway to the city district, which will be densified and linked by several new public urban and harbour spaces.</p></details><div class="acts" data-url="https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe" data-title="Kronløb Island / Vilhelm Lauritzen Architects + Cobe"><a class="act go " href="https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe" target="_blank" rel="noopener" data-act="go" data-status="">加入知识库</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n5">【3D 打印与机器人建造】</h3>
+<p><div class="item"><strong>Construction Robot Market to Reach USD 13.5 Billion by 2036 at 11.2% CAGR | Fact.MR - EIN News</strong>
+机器人建造市场预计到 2036 年将达到 135 亿美元，年复合增长率 11.2%，对 3D 打印与机器人建造行业有重要预测价值。
+<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxObF8zLW95aW5VWVlzMHhSbGpDdU5ESFgxb2l3V2ZGd3BuV1pzdWpCcDljN0ZUMzFadHljMzJSczRxZUZ4VzJKWXlOc1FUcFVTblFRRzlWeDZVR3dYYmxNbC16T18xUnZONHFva1AyNjd3UGZIZDd6T0gtMkRJbzREQjhSYlA5Mk5fS0IwMnBnN01ZWmlDc1Y3bHpORFduQkkwemdrUjJYVmhxOTNmaFh5UHlxbUFFZE9iSm9hTUEzVQ?oc=5">原文</a></p>
+<div class="acts" data-url="https://news.google.com/rss/articles/CBMivwFBVV95cUxObF8zLW95aW5VWVlzMHhSbGpDdU5ESFgxb2l3V2ZGd3BuV1pzdWpCcDljN0ZUMzFadHljMzJSczRxZUZ4VzJKWXlOc1FUcFVTblFRRzlWeDZVR3dYYmxNbC16T18xUnZONHFva1AyNjd3UGZIZDd6T0gtMkRJbzREQjhSYlA5Mk5fS0IwMnBnN01ZWmlDc1Y3bHpORFduQkkwemdrUjJYVmhxOTNmaFh5UHlxbUFFZE9iSm9hTUEzVQ?oc=5" data-title="Construction Robot Market to Reach USD 13.5 Billion by 2036 at 11.2% CAGR | Fact.MR - EIN News"><a class="act go " href="https://news.google.com/rss/articles/CBMivwFBVV95cUxObF8zLW95aW5VWVlzMHhSbGpDdU5ESFgxb2l3V2ZGd3BuV1pzdWpCcDljN0ZUMzFadHljMzJSczRxZUZ4VzJKWXlOc1FUcFVTblFRRzlWeDZVR3dYYmxNbC16T18xUnZONHFva1AyNjd3UGZIZDd6T0gtMkRJbzREQjhSYlA5Mk5fS0IwMnBnN01ZWmlDc1Y3bHpORFduQkkwemdrUjJYVmhxOTNmaFh5UHlxbUFFZE9iSm9hTUEzVQ?oc=5" target="_blank" rel="noopener" data-act="go" data-status="">加入知识库</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://news.google.com/rss/articles/CBMivwFBVV95cUxObF8zLW95aW5VWVlzMHhSbGpDdU5ESFgxb2l3V2ZGd3BuV1pzdWpCcDljN0ZUMzFadHljMzJSczRxZUZ4VzJKWXlOc1FUcFVTblFRRzlWeDZVR3dYYmxNbC16T18xUnZONHFva1AyNjd3UGZIZDd6T0gtMkRJbzREQjhSYlA5Mk5fS0IwMnBnN01ZWmlDc1Y3bHpORFduQkkwemdrUjJYVmhxOTNmaFh5UHlxbUFFZE9iSm9hTUEzVQ?oc=5"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n6">【摄影与影像】</h3>
+<p><div class="item"><strong>Adobe Expects Its Creative Cloud Business to Stall in Fiscal 2027 After Growing 9%</strong>
+Adobe 预计其创意云业务在 2027 财年将增长停滞，对图像工具和摄影软件市场趋势有重要影响。
+<a href="https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles">原文</a>
+<img src="images/2026-12-13-evening/09.webp" alt="配图" /></p>
+<div class="acts" data-url="https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles" data-title=""><a class="act go primary" href="https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://fstoppers.com/business/adobe-expects-its-creative-cloud-business-stall-fiscal-2027-after-growing-9-905950?utm_source=fstoppers&amp;utm_medium=RSS&amp;utm_campaign=rss_feed_articles"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><h3 class="n6">【时事与政策】</h3>
+<p><div class="item"><strong>The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China</strong>
+美国国会试图通过“一毫秒测试”限制英伟达 AI 芯片进入中国，对 AI 硬件出口政策有直接影响，值得关注。
+<a href="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology">原文</a>
+<img src="images/2026-12-13-evening/10.jpg" alt="配图" /></p>
+<div class="acts" data-url="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology" data-title="The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China"><a class="act go primary" href="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology" target="_blank" rel="noopener" data-act="go" data-status="">打开原文</a><button class="act" data-act="kb">加入知识库</button><span class="stat"></span></div><div class="note" data-url="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology"><textarea rows="2" placeholder="写点想法、打分、标记「要跟进」…"></textarea><button class="save">保存</button><span class="stat"></span></div></div><style>details.read{margin:8px 0;border:1px solid #e5e5ea;border-radius:10px;padding:8px 12px;background:#fafafc}details.read summary{cursor:pointer;font-size:13px;color:#007aff;list-style:none}details.read summary::-webkit-details-marker{display:none}details.read p{font-size:14px;color:#3a3a3c;margin:8px 0 2px;line-height:1.6}.note{margin:8px 0 4px;display:flex;gap:8px;align-items:flex-start}.note textarea{flex:1;min-height:38px;border:1px solid #dcdfe4;border-radius:8px;padding:8px;font-size:14px;font-family:inherit;resize:vertical}.note button{flex:0 0 auto;background:#007aff;color:#fff;border:none;border-radius:8px;padding:9px 12px;font-size:13px}.note .stat{font-size:12px;color:#8e8e93;align-self:center}.acts{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0 2px}.act{font-size:12px;padding:5px 10px;border-radius:14px;border:1px solid #d1d1d6;background:#fff;color:#3a3a3c;text-decoration:none;cursor:pointer}.act.on{background:#007aff;border-color:#007aff;color:#fff}.act.go{border-color:#007aff;color:#007aff}.acts .stat{font-size:11px;color:#8e8e93}.skill{display:flex;gap:8px;align-items:center;margin:6px 0 10px}.skill .act,.skill .deploy{font-size:12px;padding:6px 12px;border-radius:14px;border:1px solid #d1d1d6;background:#fff;color:#3a3a3c;cursor:pointer}.skill .deploy{background:#34c759;border-color:#34c759;color:#fff}.skill .deploy:disabled{opacity:.6}.skill .stat{font-size:11px;color:#8e8e93}</style>
+<script>
+(function(){
+  var store={};
+  function refresh(){
+    document.querySelectorAll('.acts').forEach(function(a){
+      var rec=store[a.dataset.url]||{};
+      var kb=a.querySelector('[data-act=kb]');
+      if(kb) kb.classList.toggle('on', !!rec.kb);
+      var todo=a.querySelector('[data-act=todo]');
+      if(todo) todo.classList.toggle('on', rec.status==='待办');
+      var go=a.querySelector('a.act.go');
+      if(go&&go.dataset.status&&rec.status===go.dataset.status) go.classList.add('on');
+      if(rec.status){ var st=a.querySelector('.stat'); if(st) st.textContent=rec.status; }
+    });
+    document.querySelectorAll('.note').forEach(function(n){
+      var rec=store[n.dataset.url]||{};
+      if(rec.note){n.querySelector('textarea').value=rec.note;n.querySelector('.stat').textContent='已保存';}
+    });
+  }
+  function post(url,payload){
+    payload.url=url;
+    return fetch('/api/notes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){return r.json();});
+  }
+  fetch('/api/notes').then(function(r){return r.json();}).then(function(d){store=d||{};refresh();}).catch(function(){});
+  document.addEventListener('click',function(e){
+    var el=e.target;
+    if(el.classList.contains('save')){
+      var n=el.closest('.note');
+      post(n.dataset.url,{note:n.querySelector('textarea').value}).then(function(){
+        n.querySelector('.stat').textContent='已保存 OK';
+        store[n.dataset.url]=store[n.dataset.url]||{};
+        store[n.dataset.url].note=n.querySelector('textarea').value;
+      });
+      return;
+    }
+    if(el.classList.contains('act')&&!el.classList.contains('go')){
+      var a=el.closest('.acts'), url=a.dataset.url, act=el.dataset.act, t=a.dataset.title||'';
+      if(act==='kb'){
+        var on=!!(store[url]&&store[url].kb);
+        post(url,{kb:!on,title:t,section:a.dataset.section||'',summary:a.dataset.summary||''}).then(function(){
+          store[url]=store[url]||{}; store[url].kb=!on; refresh(); });
+      }
+      if(act==='todo'){
+        var t2=(store[url]&&store[url].status==='待办')?'':"待办";
+        post(url,{status:t2,title:t}).then(function(){
+          store[url]=store[url]||{}; store[url].status=t2; refresh(); });
+      }
+      return;
+    }
+    if(el.classList.contains('deploy')){
+      var box=el.closest('.skill'), repo=box.dataset.repo;
+      el.disabled=true; box.querySelector('.stat').textContent='部署中…';
+      fetch('/api/deploy',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({repo:repo})}).then(function(r){return r.json();}).then(function(d){
+        box.querySelector('.stat').textContent=d.msg||(d.ok?'已部署':'失败');
+        if(!d.ok) el.disabled=false;
+      }).catch(function(){box.querySelector('.stat').textContent='部署失败';el.disabled=false;});
+      return;
+    }
+    var go=e.target.closest?e.target.closest('a.act.go'):null;
+    if(go){
+      var box=go.closest('.acts'), u=box.dataset.url, st=go.dataset.status;
+      if(st){ post(u,{status:st,title:box.dataset.title||''}).then(function(){
+        store[u]=store[u]||{}; store[u].status=st; refresh(); }); }
+    }
+  });
+})();
+</script>
+
+<footer>每日简报 · 本地模型生成 · 点标题可回原文</footer>
+</main></body></html>
